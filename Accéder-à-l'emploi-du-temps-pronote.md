@@ -7,7 +7,7 @@
 
 ![bouton-alimentation-boitier-ordinateur-personnel-pour-allumer-eteindre-pc_753362-471](https://github.com/user-attachments/assets/9c6a586f-68a0-4ae4-a7b9-69e1cec52543)
 
-3.Vérifier que le câble RK45 est branché.
+3.Vérifier que le câble RJ45 est branché.
 
 
 
