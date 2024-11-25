@@ -1,4 +1,4 @@
-# Tuto accéder au notes sur Pronote.
+# Tuto accéder aux notes sur Pronote.
 
 ## Etape 1 : Allumer l'ordinateur.
 
